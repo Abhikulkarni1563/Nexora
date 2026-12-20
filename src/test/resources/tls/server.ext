@@ -1,0 +1,3 @@
+subjectAltName=DNS:nexora.test
+extendedKeyUsage=serverAuth
+keyUsage=digitalSignature,keyEncipherment
